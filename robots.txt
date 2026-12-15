@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://totinafc.netlify.app/sitemap.xml
